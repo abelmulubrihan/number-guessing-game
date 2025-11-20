@@ -1,0 +1,19 @@
+body {
+    font-family: Arial;
+    text-align: center;
+    margin-top: 80px;
+}
+
+.counter-box {
+    background: #f4f4f4;
+    padding: 20px;
+    width: 200px;
+    margin: auto;
+    border-radius: 10px;
+}
+
+button {
+    padding: 10px 20px;
+    margin: 5px;
+    cursor: pointer;
+}
